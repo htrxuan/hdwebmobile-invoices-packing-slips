@@ -1,8 +1,8 @@
 === HDWebmobile Invoices & Packing Slips ===
 Contributors: htrxuan
 Donate link: https://paypal.me/htrxuan/20
-Tags: woocommerce, invoice, packing slip, pdf, order documents
-Requires at least: 6.9
+Tags: pdf invoice, packing slip, invoice, order receipt, shipping slip
+Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.1
@@ -10,7 +10,7 @@ Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-On-demand invoice and packing-slip documents for WooCommerce orders, printable to PDF from any browser -- no bundled PDF library.
+Print-ready invoices and packing slips for every WooCommerce order, saved as PDF from any browser, with secure role-based access control.
 
 == Description ==
 
@@ -28,7 +28,7 @@ Every document request is checked before anything is shown -- this plugin never 
 * Shows any per-item options/customizations already attached to the order (e.g. from a product-options plugin) alongside each line item
 * Works for guest and logged-in customers alike
 
-= Limitations (please read before installing) =
+= Scope & Limitations =
 * No automatic email attachment -- documents are generated on demand, not auto-attached to WooCommerce's outgoing order emails, in this version
 * No separate sequential invoice-numbering series -- the document uses the WooCommerce order number as its reference; some jurisdictions require a distinct, gapless invoice number for tax compliance, which this version doesn't provide
 * No bulk/multi-order printing -- one order, one document, at a time
@@ -37,13 +37,27 @@ Every document request is checked before anything is shown -- this plugin never 
 If it helps your site, please consider [leaving an honest review on WordPress.org](https://wordpress.org/support/plugin/hdwebmobile-invoices-packing-slips/reviews/#new-post) -- it helps other WordPress users find it. Found a problem or have an idea? Please [open a support topic](https://wordpress.org/support/plugin/hdwebmobile-invoices-packing-slips/) first so it can be fixed.
 
 = Need help with your store? =
-This plugin is made by [HD Web Mobile](https://hdwebmobile.com/), a small WordPress and WooCommerce studio. If you'd like it set up or customised for your site, or your site has a speed, checkout or PHP update problem, there are [fixed-price fixes and custom work](https://hdwebmobile.com/pricing/). Questions about the plugin itself are always answered for free here in the support forum. To find out quickly when an update breaks your checkout, there is also [Store Guardian](https://hdwebmobile.com/plugins/hdwebmobile-store-guardian/), a paid plugin that places a test order every hour.
+This plugin is made by [HD Web Mobile](https://hdwebmobile.com/), a small WordPress and WooCommerce studio. If you'd like it set up or customised for your site, or your site has a speed, checkout or PHP update problem, there are [fixed-price fixes and custom work](https://hdwebmobile.com/pricing/). Questions about the plugin itself are always answered for free here in the support forum.
 
 == Installation ==
 
 1. Upload the plugin files to the `/wp-content/plugins/hdwebmobile-invoices-packing-slips` directory, or install the plugin through the WordPress plugins screen directly.
 2. Activate the plugin through the 'Plugins' screen in WordPress. WooCommerce must already be installed and active.
 3. Go to **WooCommerce > Invoices & Packing Slips** to set your business name, address, tax/VAT ID, and invoice footer note.
+
+== Frequently Asked Questions ==
+
+= Does it work with High-Performance Order Storage (HPOS)? =
+Yes. The plugin declares HPOS compatibility and uses the WooCommerce order API, so it works with both HPOS and the older posts-based order storage.
+
+= Does it work with the block-based Cart and Checkout? =
+Yes. It works on the order after it is created, so orders from the block-based and the classic Checkout are handled the same way.
+
+= Will it work with my theme? =
+Invoices and packing slips use their own print-ready layout, so your theme makes no difference.
+
+= Does it send data to external services? =
+No. It makes no remote requests and includes no tracking. Everything stays on your site.
 
 == How to Use ==
 
